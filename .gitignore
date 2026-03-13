@@ -1,0 +1,41 @@
+# .NET Build outputs
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+
+# Visual Studio
+.vs/
+.vscode/
+*.usersettings
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Local environment files
+appsettings.Development.json
+*.env
+.env
+
+# SQLite Database
+*.db
+*.db-shm
+*.db-wal
+
+# NuGet
+.nuget/packages/
+nuget.config
+
+# Rider
+.idea/
+*.sln.iml
+
+# Mac
+.DS_Store
+
+# Logs
+logs/
+*.log
+npm-debug.log*
